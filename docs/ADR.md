@@ -1,0 +1,9 @@
+# Architecture Decision Records
+
+## 운영 규칙
+- ADR은 `docs/adr/0001-title.md` 형식으로 기록한다.
+- 이 파일은 ADR 인덱스 역할만 유지한다.
+- ADR은 결정을 바꾸기 전에 먼저 추가하거나 갱신한다.
+
+## ADR 목록
+- [ADR-0001: Harness Step PR Workflow](adr/0001-step-pr-workflow.md)
